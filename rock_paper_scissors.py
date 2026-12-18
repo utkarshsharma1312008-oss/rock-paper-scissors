@@ -1,3 +1,4 @@
+# rock-paper-scissors program using random module
 import random
 
 choices = ["rock", "paper", "scissors"]
